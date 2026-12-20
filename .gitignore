@@ -1,0 +1,38 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Backups and database exports
+backups/
+*.bak
+*.dump
+*.sql.gz
+
+# User-uploaded files
+uploads/*
+!uploads/.gitkeep
+!uploads/.htaccess
+!uploads/index.html
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Local databases
+*.sqlite
+*.sqlite3
+*.db
+
+# Archives
+*.zip
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor settings
+.vscode/
+.idea/

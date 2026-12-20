@@ -1,0 +1,6 @@
+# Deny all direct access and disable PHP execution in uploads
+Options -Indexes -ExecCGI
+<IfModule mod_php.c>
+    php_flag engine off
+</IfModule>
+Require all denied
